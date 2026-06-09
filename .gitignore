@@ -1,0 +1,17 @@
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.idea/
+*.iws
+*.iml
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+*.db
+*.sqlite3
